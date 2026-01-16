@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product</title>
+     <!-- Tailwind CSS CDN link -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
+</head>
+<body>
+     <!-- navbar -->
+    <nav class="bg-green-100 p-3 flex items-center justify-between shadow-xl sticky top-0 z-10">
+        <h1 class="text-2xl font-bold">Greenden</h1>
+            <ul class="flex gap-5 text-grey-600 hidden md:flex">
+            <li>
+                <a class="hover:underline hover:text-black" href="index.html">Home</a>
+            </li>
+            <li>
+                <a class="hover:underline hover:text-black" href="product.html">Products</a>
+            </li>
+            <li>
+                <a class="hover:underline hover:text-black" href="contact.html">Contact</a>
+            </li>
+        </ul>
+    </nav>
+    <!-- products -->
+     <section class="text-center"> 
+        <h1 class="font-bold text-3xl p-5 gap-5">Our Products</h1>
+     <input type="text" placeholder="Search for your products..." class="border border-black p-2 m-3" style="width: 80%;">
+        <br>
+         <div class="grid grid-cols-2 md:grid-cols-4 mt-5 gap-5">
+           <div >
+            <img src="./img/Dumb cane.png"  class="inline hover:shadow-xl transform hover:-translate-y-2">
+            <h1>Dumb Cane</h1>
+            <p>$40</p>
+
+           </div>
+            <div>
+            <img src="./img/rose.png"class="inline hover:shadow-xl transform hover:-translate-y-2">
+            <h1>Rose Plant</h1>
+            <p>$20</p>
+
+           </div>
+            <div>
+            <img src="./img/coleus.png" class="inline hover:shadow-xl transform hover:-translate-y-2">
+            <h1> Coleus</h1>
+            <p>$50</p>
+
+           </div>
+            <div>
+            <img src="./img/Pothos.png" class="inline hover:shadow-xl transform hover:-translate-y-2">
+            <h1>Pothos</h1>
+            <p>$70</p>
+
+           </div>
+           <div>
+            <img src="./img/coleus.png" class="inline hover:shadow-xl transform hover:-translate-y-2">
+            <h1> Coleus</h1>
+            <p>$50</p>
+
+           </div>
+            <div>
+            <img src="./img/Pothos.png" class="inline hover:shadow-xl transform hover:-translate-y-2">
+            <h1>Pothos</h1>
+            <p>$70</p>
+
+           </div>
+            <div >
+            <img src="./img/Dumb cane.png"  class="inline hover:shadow-xl transform hover:-translate-y-2">
+            <h1>Dumb Cane</h1>
+            <p>$40</p>
+
+           </div>
+            <div>
+            <img src="./img/rose.png"class="inline hover:shadow-xl transform hover:-translate-y-2">
+            <h1>Rose Plant</h1>
+            <p>$20</p>
+
+           </div>
+        </div>
+     </section>   
+    
+     <!-- footer -->
+       <section class="bg-green-100 p-10 flex flex-col gap-5">
+            <h1 class="text-4xl font-bold">Greenden</h1>
+            <p>The standard chunk of lorem ipsum used Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+            <p>@ 2025 Greenden.com</p>
+        </section>
+</body>
+</html>
